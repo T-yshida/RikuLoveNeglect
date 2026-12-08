@@ -62,9 +62,9 @@ public class CharactorViewManager : MonoBehaviour
             //ƒXƒP[ƒ‹‚ğfloat•ÏŠ·‚·‚é
             var scale = float.Parse(sts[4]);
 
-            //‚±‚ê‚Ì•ª@‰ÁZ‚·‚é
+            //position‚Ì•ª@‰ÁZ‚·‚é
             currentView.Move(new Vector2(x, y), 0);
-            //‚±‚ê‚Ì•ª@Š|‚¯‚é
+            //scale‚Ì•ª@Š|‚¯‚é
             currentView.Scale(scale, 0);
 
             currentView.SetSprite(charEnumSelect(sts[2]));
@@ -85,9 +85,9 @@ public class CharactorViewManager : MonoBehaviour
         var scale = float.Parse(sts[3]);
         //•b”‚ğfloat•ÏŠ·‚·‚é
         var sec = float.Parse(sts[4]);
-        //‚±‚ê‚Ì•ª@‰ÁZ‚·‚é
+        //position‚Ì•ª@‰ÁZ‚·‚é
         currentView.Move(new Vector2(x, y), sec);
-        //‚±‚ê‚Ì•ª@Š|‚¯‚é
+        //scale‚Ì•ª@Š|‚¯‚é
         currentView.Scale(scale, sec);
         GameManager.commandExecuting = false;
     }
